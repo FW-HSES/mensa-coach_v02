@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T08:20:55+01:00",
+ "stand": "2026-12-02T08:22:07+01:00",
  "tage": [
   {
    "datum": "2026-11-30",
@@ -14,8 +14,8 @@
      "kcal_100g": 141.0,
      "eiweiss_100g": 3.9,
      "gesundheit": 7,
-     "kcal_portion": 353,
-     "begruendung": "Vollkorn, Nüsse, wenig Fett, ausgewogen"
+     "kcal_portion": 423,
+     "begruendung": "Viel Gemüse, gesunde Fette, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 86.0,
      "eiweiss_100g": 4.1,
-     "gesundheit": 3,
-     "kcal_portion": 215,
-     "begruendung": "Fettige Wurst, Sauce, wenig Gemüse"
+     "gesundheit": 4,
+     "kcal_portion": 258,
+     "begruendung": "Fettig, wenig Gemüse, hoher Salzgehalt"
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 114.0,
      "eiweiss_100g": 3.8,
      "gesundheit": 8,
-     "kcal_portion": 285,
-     "begruendung": "Hülsenfrüchte, wenig Fett, ballaststoffreich"
+     "kcal_portion": 342,
+     "begruendung": "Proteinreich, ballaststoffreich, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -56,8 +56,8 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 2.9,
      "gesundheit": 5,
-     "kcal_portion": 238,
-     "begruendung": "Pasta, Pesto, moderater Fettgehalt"
+     "kcal_portion": 285,
+     "begruendung": "Pesto enthält Fett, wenig Gemüse"
     },
     {
      "kategorie": "Hauptgericht",
@@ -67,9 +67,9 @@
      "vegetarisch": false,
      "kcal_100g": 127.0,
      "eiweiss_100g": 10.4,
-     "gesundheit": 4,
-     "kcal_portion": 318,
-     "begruendung": "Fleisch, Spätzle, hoher Kaloriengehalt"
+     "gesundheit": 5,
+     "kcal_portion": 381,
+     "begruendung": "Fleisch, Paprika gut, aber kalorienreich"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "kcal_100g": 84.0,
      "eiweiss_100g": 4.8,
      "gesundheit": 8,
-     "kcal_portion": 210,
-     "begruendung": "Vegan, proteinreich, wenig gesättigte Fette"
+     "kcal_portion": 252,
+     "begruendung": "Vegan, wenig Fett, ausgewogen"
     },
     {
      "kategorie": "Hauptgericht",
@@ -98,8 +98,8 @@
      "kcal_100g": 61.0,
      "eiweiss_100g": 2.1,
      "gesundheit": 9,
-     "kcal_portion": 153,
-     "begruendung": "Gemüse, sehr low calorie, nährstoffreich"
+     "kcal_portion": 183,
+     "begruendung": "Sehr leicht, viel Gemüse, wenig Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 195.0,
      "eiweiss_100g": 10.4,
-     "gesundheit": 2,
-     "kcal_portion": 488,
-     "begruendung": "Panierte Schnitzel, Sahnesauce, sehr kalorienreich"
+     "gesundheit": 3,
+     "kcal_portion": 585,
+     "begruendung": "Sehr fettig, panierte Schnitzel, hohe Kalorien"
     }
    ]
   },
@@ -127,9 +127,9 @@
      "vegetarisch": true,
      "kcal_100g": 92.0,
      "eiweiss_100g": 5.9,
-     "gesundheit": 8,
-     "kcal_portion": 230,
-     "begruendung": "Linsen, vegane Spätzle, proteinreich"
+     "gesundheit": 7,
+     "kcal_portion": 276,
+     "begruendung": "Linsen proteinreich, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -139,9 +139,9 @@
      "vegetarisch": true,
      "kcal_100g": 62.0,
      "eiweiss_100g": 1.2,
-     "gesundheit": 7,
-     "kcal_portion": 158,
-     "begruendung": "Rösti, Kürbisragout, ausgewogenes Gemüse"
+     "gesundheit": 8,
+     "kcal_portion": 189,
+     "begruendung": "Leicht, wenig Fett, gutes Gemüse"
     },
     {
      "kategorie": "Hauptgericht",
@@ -152,8 +152,8 @@
      "kcal_100g": 148.0,
      "eiweiss_100g": 6.6,
      "gesundheit": 5,
-     "kcal_portion": 370,
-     "begruendung": "Linsen, Spätzle, moderate Kalorien"
+     "kcal_portion": 444,
+     "begruendung": "Kombination schwer, moderate Protein"
     }
    ]
   },
@@ -170,8 +170,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 4.8,
      "gesundheit": 7,
-     "kcal_portion": 220,
-     "begruendung": "Tomaten, Tofu, wenig Fett, proteinreich"
+     "kcal_portion": 264,
+     "begruendung": "Tofu protein, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 4.8,
-     "gesundheit": 2,
-     "kcal_portion": 370,
-     "begruendung": "Pommes, Käse, sehr fett- und kalorienreich"
+     "gesundheit": 4,
+     "kcal_portion": 444,
+     "begruendung": "Pommes fettig, viel Salz"
     },
     {
      "kategorie": "Hauptgericht",
@@ -193,9 +193,9 @@
      "vegetarisch": false,
      "kcal_100g": 115.0,
      "eiweiss_100g": 7.0,
-     "gesundheit": 5,
-     "kcal_portion": 288,
-     "begruendung": "Fisch, Sauce, moderate Kalorien"
+     "gesundheit": 6,
+     "kcal_portion": 345,
+     "begruendung": "Fisch gut, Sauce fettig"
     }
    ]
   }
