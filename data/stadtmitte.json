@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T08:22:07+01:00",
+ "stand": "2026-12-03T08:28:15+01:00",
  "tage": [
   {
    "datum": "2026-11-30",
@@ -13,9 +13,9 @@
      "vegetarisch": true,
      "kcal_100g": 141.0,
      "eiweiss_100g": 3.9,
-     "gesundheit": 7,
+     "gesundheit": 8,
      "kcal_portion": 423,
-     "begruendung": "Viel Gemüse, gesunde Fette, moderate Kalorien"
+     "begruendung": "Viel Getreide, Nüsse, moderat Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
      "eiweiss_100g": 4.1,
      "gesundheit": 4,
      "kcal_portion": 258,
-     "begruendung": "Fettig, wenig Gemüse, hoher Salzgehalt"
+     "begruendung": "Fleisch, Sauce, Kartoffeln, hoher Fettgehalt"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 114.0,
      "eiweiss_100g": 3.8,
-     "gesundheit": 8,
+     "gesundheit": 7,
      "kcal_portion": 342,
-     "begruendung": "Proteinreich, ballaststoffreich, moderate Kalorien"
+     "begruendung": "Hülsenfrüchte, wenig Fett, ausgewogen"
     },
     {
      "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 2.9,
      "gesundheit": 5,
      "kcal_portion": 285,
-     "begruendung": "Pesto enthält Fett, wenig Gemüse"
+     "begruendung": "Pasta, Pesto, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 10.4,
      "gesundheit": 5,
      "kcal_portion": 381,
-     "begruendung": "Fleisch, Paprika gut, aber kalorienreich"
+     "begruendung": "Fleisch, Spätzle, etwas Gemüse"
     }
    ]
   },
@@ -87,7 +87,7 @@
      "eiweiss_100g": 4.8,
      "gesundheit": 8,
      "kcal_portion": 252,
-     "begruendung": "Vegan, wenig Fett, ausgewogen"
+     "begruendung": "Vegan, proteinreich, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -99,19 +99,19 @@
      "eiweiss_100g": 2.1,
      "gesundheit": 9,
      "kcal_portion": 183,
-     "begruendung": "Sehr leicht, viel Gemüse, wenig Kalorien"
+     "begruendung": "Rein Gemüse, sehr low calorie"
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Paniertes Schweineschnitzel mit Pilzsauce und Kräuterknöpfle",
+     "name": "Paniertes Schweineschnitzel mit Pilzsauce und Spätzle",
      "preis_studierende": 5.4,
      "vegan": false,
      "vegetarisch": false,
-     "kcal_100g": 195.0,
-     "eiweiss_100g": 10.4,
-     "gesundheit": 3,
-     "kcal_portion": 585,
-     "begruendung": "Sehr fettig, panierte Schnitzel, hohe Kalorien"
+     "kcal_100g": 157.0,
+     "eiweiss_100g": 9.0,
+     "gesundheit": 4,
+     "kcal_portion": 471,
+     "begruendung": "Panierte Schnitzel, Pilzsauce, kalorienreich"
     }
    ]
   },
@@ -127,9 +127,9 @@
      "vegetarisch": true,
      "kcal_100g": 92.0,
      "eiweiss_100g": 5.9,
-     "gesundheit": 7,
+     "gesundheit": 8,
      "kcal_portion": 276,
-     "begruendung": "Linsen proteinreich, moderate Kalorien"
+     "begruendung": "Linsen, vegane Spätzle, proteinreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -139,9 +139,9 @@
      "vegetarisch": true,
      "kcal_100g": 62.0,
      "eiweiss_100g": 1.2,
-     "gesundheit": 8,
+     "gesundheit": 7,
      "kcal_portion": 189,
-     "begruendung": "Leicht, wenig Fett, gutes Gemüse"
+     "begruendung": "Rösti, Kürbis, moderat Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 6.6,
-     "gesundheit": 5,
+     "gesundheit": 6,
      "kcal_portion": 444,
-     "begruendung": "Kombination schwer, moderate Protein"
+     "begruendung": "Linsen, Spätzle, etwas Fett"
     }
    ]
   },
@@ -171,7 +171,7 @@
      "eiweiss_100g": 4.8,
      "gesundheit": 7,
      "kcal_portion": 264,
-     "begruendung": "Tofu protein, wenig Fett"
+     "begruendung": "Tomaten, Tofu, ausgewogen"
     },
     {
      "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 4.8,
-     "gesundheit": 4,
+     "gesundheit": 2,
      "kcal_portion": 444,
-     "begruendung": "Pommes fettig, viel Salz"
+     "begruendung": "Frittierte Pommes, Käse, sehr fettig"
     },
     {
      "kategorie": "Hauptgericht",
@@ -193,9 +193,9 @@
      "vegetarisch": false,
      "kcal_100g": 115.0,
      "eiweiss_100g": 7.0,
-     "gesundheit": 6,
+     "gesundheit": 5,
      "kcal_portion": 345,
-     "begruendung": "Fisch gut, Sauce fettig"
+     "begruendung": "Fisch, Sauce, Salzgehalt"
     }
    ]
   }
