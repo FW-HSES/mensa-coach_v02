@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T08:28:15+01:00",
+ "stand": "2026-12-04T07:04:22+01:00",
  "tage": [
   {
    "datum": "2026-11-30",
@@ -14,8 +14,8 @@
      "kcal_100g": 141.0,
      "eiweiss_100g": 3.9,
      "gesundheit": 8,
-     "kcal_portion": 423,
-     "begruendung": "Viel Getreide, Nüsse, moderat Fett"
+     "kcal_portion": 353,
+     "begruendung": "Vollkorn, Nüsse, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -26,8 +26,8 @@
      "kcal_100g": 86.0,
      "eiweiss_100g": 4.1,
      "gesundheit": 4,
-     "kcal_portion": 258,
-     "begruendung": "Fleisch, Sauce, Kartoffeln, hoher Fettgehalt"
+     "kcal_portion": 215,
+     "begruendung": "Fettig, viel Fleisch, wenig Gemüse"
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 114.0,
      "eiweiss_100g": 3.8,
      "gesundheit": 7,
-     "kcal_portion": 342,
-     "begruendung": "Hülsenfrüchte, wenig Fett, ausgewogen"
+     "kcal_portion": 285,
+     "begruendung": "Hülsenfrüchte, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -56,8 +56,8 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 2.9,
      "gesundheit": 5,
-     "kcal_portion": 285,
-     "begruendung": "Pasta, Pesto, moderate Kalorien"
+     "kcal_portion": 238,
+     "begruendung": "Pesto enthält Öl, wenig Gemüse"
     },
     {
      "kategorie": "Hauptgericht",
@@ -68,8 +68,8 @@
      "kcal_100g": 127.0,
      "eiweiss_100g": 10.4,
      "gesundheit": 5,
-     "kcal_portion": 381,
-     "begruendung": "Fleisch, Spätzle, etwas Gemüse"
+     "kcal_portion": 318,
+     "begruendung": "Fleischreich, moderate Kohlenhydrate"
     }
    ]
   },
@@ -86,7 +86,7 @@
      "kcal_100g": 84.0,
      "eiweiss_100g": 4.8,
      "gesundheit": 8,
-     "kcal_portion": 252,
+     "kcal_portion": 210,
      "begruendung": "Vegan, proteinreich, wenig Fett"
     },
     {
@@ -98,8 +98,8 @@
      "kcal_100g": 61.0,
      "eiweiss_100g": 2.1,
      "gesundheit": 9,
-     "kcal_portion": 183,
-     "begruendung": "Rein Gemüse, sehr low calorie"
+     "kcal_portion": 153,
+     "begruendung": "Gemüse, sehr low calorie"
     },
     {
      "kategorie": "Hauptgericht",
@@ -110,8 +110,8 @@
      "kcal_100g": 157.0,
      "eiweiss_100g": 9.0,
      "gesundheit": 4,
-     "kcal_portion": 471,
-     "begruendung": "Panierte Schnitzel, Pilzsauce, kalorienreich"
+     "kcal_portion": 393,
+     "begruendung": "Panierte Schnitzel, hohe Kalorien"
     }
    ]
   },
@@ -128,8 +128,8 @@
      "kcal_100g": 92.0,
      "eiweiss_100g": 5.9,
      "gesundheit": 8,
-     "kcal_portion": 276,
-     "begruendung": "Linsen, vegane Spätzle, proteinreich"
+     "kcal_portion": 230,
+     "begruendung": "Linsen, proteinreich, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -140,8 +140,8 @@
      "kcal_100g": 62.0,
      "eiweiss_100g": 1.2,
      "gesundheit": 7,
-     "kcal_portion": 189,
-     "begruendung": "Rösti, Kürbis, moderat Kalorien"
+     "kcal_portion": 158,
+     "begruendung": "Kürbis, wenig Fett, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 6.6,
-     "gesundheit": 6,
-     "kcal_portion": 444,
-     "begruendung": "Linsen, Spätzle, etwas Fett"
+     "gesundheit": 5,
+     "kcal_portion": 370,
+     "begruendung": "Linsen gut, aber schwere Spätzle"
     }
    ]
   },
@@ -170,8 +170,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 4.8,
      "gesundheit": 7,
-     "kcal_portion": 264,
-     "begruendung": "Tomaten, Tofu, ausgewogen"
+     "kcal_portion": 220,
+     "begruendung": "Tofu, Gemüse, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -182,8 +182,8 @@
      "kcal_100g": 148.0,
      "eiweiss_100g": 4.8,
      "gesundheit": 2,
-     "kcal_portion": 444,
-     "begruendung": "Frittierte Pommes, Käse, sehr fettig"
+     "kcal_portion": 370,
+     "begruendung": "Frittierte Pommes, viel Käse, sehr kalorienreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -194,8 +194,8 @@
      "kcal_100g": 115.0,
      "eiweiss_100g": 7.0,
      "gesundheit": 5,
-     "kcal_portion": 345,
-     "begruendung": "Fisch, Sauce, Salzgehalt"
+     "kcal_portion": 288,
+     "begruendung": "Fisch, aber Panade und Sauce"
     }
    ]
   }
