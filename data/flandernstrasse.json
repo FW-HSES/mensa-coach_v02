@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T07:51:14+01:00",
+ "stand": "2026-12-11T07:42:34+01:00",
  "tage": [
   {
    "datum": "2026-12-07",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 4.4,
      "gesundheit": 8,
      "kcal_portion": 324,
-     "begruendung": "Viel Gemüse, wenig Fett"
+     "begruendung": "Viel Gemüse, wenig Fett, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
      "eiweiss_100g": 8.5,
      "gesundheit": 4,
      "kcal_portion": 666,
-     "begruendung": "Frittierte Pommes, fettreiche Sauce"
+     "begruendung": "Frittierte Pommes, fettreiche Sauce, wenig Gemüse"
     }
    ]
   },
@@ -45,7 +45,7 @@
      "eiweiss_100g": 2.4,
      "gesundheit": 9,
      "kcal_portion": 240,
-     "begruendung": "Ballaststoffreich, wenig Fett"
+     "begruendung": "Low‑Cal, viel Gemüse, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 0.4,
      "gesundheit": 3,
      "kcal_portion": 84,
-     "begruendung": "Sehr kalorienarm, aber wenig Nährstoffe"
+     "begruendung": "Sehr kalorienarm, aber wenig Nährstoffe, Sahnesauce"
     },
     {
      "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 5.4,
      "gesundheit": 5,
      "kcal_portion": 381,
-     "begruendung": "Fisch gut, Remoulade und Bratkartoffeln schwer"
+     "begruendung": "Panierte Fisch, Remoulade, Bratkartoffeln, mittlerer Fettgehalt"
     }
    ]
   },
@@ -87,7 +87,7 @@
      "eiweiss_100g": 2.0,
      "gesundheit": 7,
      "kcal_portion": 264,
-     "begruendung": "Gemüse, aber frittierte Kartoffeln"
+     "begruendung": "Gemüsebeilage, moderate Kalorien, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -99,7 +99,7 @@
      "eiweiss_100g": 1.4,
      "gesundheit": 6,
      "kcal_portion": 240,
-     "begruendung": "Fruchtig, aber wenig Protein"
+     "begruendung": "Fruchtige Sauce, aber wenig Eiweiß, mittlerer Kaloriengehalt"
     },
     {
      "kategorie": "Hauptgericht",
@@ -111,7 +111,7 @@
      "eiweiss_100g": 8.0,
      "gesundheit": 7,
      "kcal_portion": 456,
-     "begruendung": "Mageres Hähnchen, aber Sahnesauce"
+     "begruendung": "Mageres Hähnchen, Tomatensauce, moderate Kohlenhydrate"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 414,
-     "begruendung": "Pesto enthält Öl, aber Gemüseanteil"
+     "begruendung": "Pesto enthält Öl, aber viel Grün, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -141,7 +141,7 @@
      "eiweiss_100g": 8.7,
      "gesundheit": 6,
      "kcal_portion": 345,
-     "begruendung": "Hähnchen gut, schwere Rahmsauce"
+     "begruendung": "Hähnchen gut, aber Sahnesauce und Spätzle erhöhen Kalorien"
     }
    ]
   },
@@ -157,9 +157,9 @@
      "vegetarisch": true,
      "kcal_100g": 121.0,
      "eiweiss_100g": 5.7,
-     "gesundheit": 7,
+     "gesundheit": 8,
      "kcal_portion": 363,
-     "begruendung": "Pflanzlich, moderater Fettgehalt"
+     "begruendung": "Pflanzliches Protein, moderate Kalorien, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -171,7 +171,7 @@
      "eiweiss_100g": 23.5,
      "gesundheit": 4,
      "kcal_portion": 1263,
-     "begruendung": "Hoher Fett- und Kaloriengehalt"
+     "begruendung": "Frittierter Fisch, schwere Sauce, sehr kalorienreich"
     }
    ]
   }
