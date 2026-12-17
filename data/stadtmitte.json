@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T16:55:07+01:00",
+ "stand": "2026-12-17T12:36:59+01:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 2.8,
      "gesundheit": 7,
      "kcal_portion": 260,
-     "begruendung": "Vegan, wenig Fett, proteinarm"
+     "begruendung": "Tofu, Gemüse, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -26,8 +26,8 @@
      "kcal_100g": 186.0,
      "eiweiss_100g": 8.0,
      "gesundheit": 4,
-     "kcal_portion": 466,
-     "begruendung": "Käsig, hoher Fettgehalt"
+     "kcal_portion": 465,
+     "begruendung": "Käsehaltig, wenig Gemüse, hoher Fettanteil"
     }
    ]
   },
@@ -57,7 +57,7 @@
      "eiweiss_100g": 7.2,
      "gesundheit": 5,
      "kcal_portion": 313,
-     "begruendung": "Fleisch, Sauce, Beilagen erhöhen Kalorien"
+     "begruendung": "Fleisch, Sauce, Beilagen erhöhen Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 1.9,
      "gesundheit": 9,
      "kcal_portion": 220,
-     "begruendung": "Vegan, wenig Fett, ballaststoffreich"
+     "begruendung": "Vegan, wenig Fett, viel Ballaststoffe"
     }
    ]
   },
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 119.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 5,
+     "gesundheit": 4,
      "kcal_portion": 298,
-     "begruendung": "Wurst, frittierte Kartoffeln"
+     "begruendung": "Wurst, frittierte Kartoffeln, hoher Fettgehalt"
     }
    ]
   },
@@ -141,7 +141,7 @@
      "eiweiss_100g": 6.9,
      "gesundheit": 4,
      "kcal_portion": 595,
-     "begruendung": "Hohe Kalorien, Tofu wenig Protein"
+     "begruendung": "Hoher Kaloriengehalt, wenig Gemüse"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 158.0,
      "eiweiss_100g": 9.5,
-     "gesundheit": 4,
+     "gesundheit": 3,
      "kcal_portion": 395,
-     "begruendung": "Frittierte Wings, hohe Kalorien"
+     "begruendung": "Frittierte Wings, reich an Fett"
     }
    ]
   },
@@ -171,7 +171,7 @@
      "eiweiss_100g": 8.2,
      "gesundheit": 7,
      "kcal_portion": 403,
-     "begruendung": "Pflanzliche Bolognese, moderate Kalorien"
+     "begruendung": "Sojabolognese pflanzlich, kohlenhydratreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -183,7 +183,7 @@
      "eiweiss_100g": 6.2,
      "gesundheit": 4,
      "kcal_portion": 448,
-     "begruendung": "Panierte Fischstäbchen, Remoulade, fettig"
+     "begruendung": "Panierte Fischstäbchen, Remoulade, hoher Fett"
     }
    ]
   }
