@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T12:36:59+01:00",
+ "stand": "2026-12-18T12:11:28+01:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 2.8,
      "gesundheit": 7,
      "kcal_portion": 260,
-     "begruendung": "Tofu, Gemüse, moderate Kalorien"
+     "begruendung": "Tofu, wenig Fett, aber Sauce"
     },
     {
      "kategorie": "Hauptgericht",
@@ -26,8 +26,8 @@
      "kcal_100g": 186.0,
      "eiweiss_100g": 8.0,
      "gesundheit": 4,
-     "kcal_portion": 465,
-     "begruendung": "Käsehaltig, wenig Gemüse, hoher Fettanteil"
+     "kcal_portion": 466,
+     "begruendung": "Käsig, hoher Kalorien- und Fettanteil"
     }
    ]
   },
@@ -45,7 +45,7 @@
      "eiweiss_100g": 7.6,
      "gesundheit": 8,
      "kcal_portion": 328,
-     "begruendung": "Pflanzlich, proteinreich, moderate Kalorien"
+     "begruendung": "Proteinreich, wenig Fett, ballaststoffreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 7.2,
      "gesundheit": 5,
      "kcal_portion": 313,
-     "begruendung": "Fleisch, Sauce, Beilagen erhöhen Fett"
+     "begruendung": "Fleisch und Sauce, mittlerer Salzgehalt"
     },
     {
      "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 1.9,
      "gesundheit": 9,
      "kcal_portion": 220,
-     "begruendung": "Vegan, wenig Fett, viel Ballaststoffe"
+     "begruendung": "Vegan, wenig Kalorien, viel Gemüse"
     }
    ]
   },
@@ -87,7 +87,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 395,
-     "begruendung": "Tomatensauce gut, aber kohlenhydratreich"
+     "begruendung": "Tomatensugo gut, aber kohlenhydratreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -99,7 +99,7 @@
      "eiweiss_100g": 2.3,
      "gesundheit": 6,
      "kcal_portion": 240,
-     "begruendung": "Milchreis süß, moderate Kalorien"
+     "begruendung": "Zuckerhaltig, aber milde Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 119.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 4,
+     "gesundheit": 5,
      "kcal_portion": 298,
-     "begruendung": "Wurst, frittierte Kartoffeln, hoher Fettgehalt"
+     "begruendung": "Wurst, frittierte Kartoffeln, moderat"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 3.6,
      "gesundheit": 8,
      "kcal_portion": 253,
-     "begruendung": "Vollkorn, Hülsenfrüchte, wenig Fett"
+     "begruendung": "Vollkorn, Hülsenfrüchte, ausgewogen"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 158.0,
      "eiweiss_100g": 9.5,
-     "gesundheit": 3,
+     "gesundheit": 4,
      "kcal_portion": 395,
-     "begruendung": "Frittierte Wings, reich an Fett"
+     "begruendung": "Frittierte Wings, hohe Fett- und Salzwerte"
     }
    ]
   },
@@ -171,7 +171,7 @@
      "eiweiss_100g": 8.2,
      "gesundheit": 7,
      "kcal_portion": 403,
-     "begruendung": "Sojabolognese pflanzlich, kohlenhydratreich"
+     "begruendung": "Pflanzliche Bolognese, proteinreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
      "vegetarisch": false,
      "kcal_100g": 179.0,
      "eiweiss_100g": 6.2,
-     "gesundheit": 4,
+     "gesundheit": 5,
      "kcal_portion": 448,
-     "begruendung": "Panierte Fischstäbchen, Remoulade, hoher Fett"
+     "begruendung": "Panierte Fischstäbchen, Remoulade erhöht Fett"
     }
    ]
   }
