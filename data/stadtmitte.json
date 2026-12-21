@@ -1,191 +1,80 @@
 {
- "stand": "2026-12-18T12:11:28+01:00",
+ "stand": "2026-12-21T13:53:25+01:00",
  "tage": [
   {
-   "datum": "2026-12-14",
+   "datum": "2026-12-21",
    "wochentag": "Montag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Hirsecurry-Pfanne mit Soja-Würzdip",
+     "name": "Gnocchi mit Tomatensauce und Rucolagarnitur",
      "preis_studierende": 2.99,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 104.0,
-     "eiweiss_100g": 2.8,
+     "kcal_100g": 129.0,
+     "eiweiss_100g": 3.2,
      "gesundheit": 7,
-     "kcal_portion": 260,
-     "begruendung": "Tofu, wenig Fett, aber Sauce"
+     "kcal_portion": 258,
+     "begruendung": "Gutes Gemüse, moderate Kohlenhydrate, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Allgäuer Käsespätzle mit Zwiebelschmelze",
-     "preis_studierende": 4.5,
+     "name": "5 Mini Nürnberger Bratwürste mit Bratensauce mit Sauerkraut und Kartoffelpüree",
+     "preis_studierende": 5.2,
      "vegan": false,
-     "vegetarisch": true,
-     "kcal_100g": 186.0,
-     "eiweiss_100g": 8.0,
+     "vegetarisch": false,
+     "kcal_100g": 95.0,
+     "eiweiss_100g": 4.7,
      "gesundheit": 4,
-     "kcal_portion": 466,
-     "begruendung": "Käsig, hoher Kalorien- und Fettanteil"
+     "kcal_portion": 190,
+     "begruendung": "Fettige Würste, Salz, hohe Kalorien"
     }
    ]
   },
   {
-   "datum": "2026-12-15",
+   "datum": "2026-12-22",
    "wochentag": "Dienstag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Chili sin Carne und Reis",
+     "name": "Blumenkohl-Kartoffel-Curry und Reis",
      "preis_studierende": 2.99,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 131.0,
-     "eiweiss_100g": 7.6,
-     "gesundheit": 8,
-     "kcal_portion": 328,
-     "begruendung": "Proteinreich, wenig Fett, ballaststoffreich"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Schweinebraten mit Bratensauce , Rotkraut und Kartoffelknödel",
-     "preis_studierende": 5.4,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 125.0,
-     "eiweiss_100g": 7.2,
-     "gesundheit": 5,
-     "kcal_portion": 313,
-     "begruendung": "Fleisch und Sauce, mittlerer Salzgehalt"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Ofenkartoffel mit veganem Sour Creme Dip und Salat",
-     "preis_studierende": 3.8,
      "vegan": true,
      "vegetarisch": true,
      "kcal_100g": 88.0,
-     "eiweiss_100g": 1.9,
+     "eiweiss_100g": 2.0,
      "gesundheit": 9,
-     "kcal_portion": 220,
-     "begruendung": "Vegan, wenig Kalorien, viel Gemüse"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-16",
-   "wochentag": "Mittwoch",
-   "gerichte": [
-    {
-     "kategorie": "Veganer Renner",
-     "name": "Penne an Tomatensugo mit Kräutern",
-     "preis_studierende": 2.99,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 158.0,
-     "eiweiss_100g": 4.6,
-     "gesundheit": 6,
-     "kcal_portion": 395,
-     "begruendung": "Tomatensugo gut, aber kohlenhydratreich"
+     "kcal_portion": 176,
+     "begruendung": "Viel Gemüse, wenig Fett, niedrige Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Milchreis mit Apfelmus und Zimt Zucker",
-     "preis_studierende": 3.1,
-     "vegan": false,
-     "vegetarisch": true,
-     "kcal_100g": 96.0,
-     "eiweiss_100g": 2.3,
-     "gesundheit": 6,
-     "kcal_portion": 240,
-     "begruendung": "Zuckerhaltig, aber milde Kalorien"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Wurstgulasch mit Risoleekartoffeln",
-     "preis_studierende": 4.6,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 119.0,
-     "eiweiss_100g": 4.6,
-     "gesundheit": 5,
-     "kcal_portion": 298,
-     "begruendung": "Wurst, frittierte Kartoffeln, moderat"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-17",
-   "wochentag": "Donnerstag",
-   "gerichte": [
-    {
-     "kategorie": "Veganer Renner",
-     "name": "Grünkernragout mit Kichererbsen und Dinkelvollkornbrötchen",
-     "preis_studierende": 2.99,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 101.0,
-     "eiweiss_100g": 3.6,
-     "gesundheit": 8,
-     "kcal_portion": 253,
-     "begruendung": "Vollkorn, Hülsenfrüchte, ausgewogen"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Gnocchi- Gemüsepfanne mit mariniertem Tofu und Tomatensauce",
-     "preis_studierende": 4.2,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 238.0,
-     "eiweiss_100g": 6.9,
-     "gesundheit": 4,
-     "kcal_portion": 595,
-     "begruendung": "Hoher Kaloriengehalt, wenig Gemüse"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Scharfe Chicken Wings mit Farmersalat und Country Potatoes",
-     "preis_studierende": 5.8,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 158.0,
-     "eiweiss_100g": 9.5,
-     "gesundheit": 4,
-     "kcal_portion": 395,
-     "begruendung": "Frittierte Wings, hohe Fett- und Salzwerte"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-18",
-   "wochentag": "Freitag",
-   "gerichte": [
-    {
-     "kategorie": "Veganer Renner",
-     "name": "Spaghetti mit Sojabolognese",
-     "preis_studierende": 2.99,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 161.0,
-     "eiweiss_100g": 8.2,
-     "gesundheit": 7,
-     "kcal_portion": 403,
-     "begruendung": "Pflanzliche Bolognese, proteinreich"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Fischstäbchen mit Remouladensauce und Salzkartoffeln",
+     "name": "Gebackener Fleischkäse an Bratensauce mit grobem Senf und Kartoffelsalat",
      "preis_studierende": 4.9,
      "vegan": false,
      "vegetarisch": false,
-     "kcal_100g": 179.0,
-     "eiweiss_100g": 6.2,
+     "kcal_100g": 131.0,
+     "eiweiss_100g": 5.6,
      "gesundheit": 5,
-     "kcal_portion": 448,
-     "begruendung": "Panierte Fischstäbchen, Remoulade erhöht Fett"
+     "kcal_portion": 262,
+     "begruendung": "Fettig, viel Fleisch, moderate Kalorien"
     }
    ]
+  },
+  {
+   "datum": "2026-12-23",
+   "wochentag": "Mittwoch",
+   "gerichte": []
+  },
+  {
+   "datum": "2026-12-24",
+   "wochentag": "Donnerstag",
+   "gerichte": []
+  },
+  {
+   "datum": "2026-12-25",
+   "wochentag": "Freitag",
+   "gerichte": []
   }
  ]
 }
