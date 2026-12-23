@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T13:53:25+01:00",
+ "stand": "2026-12-23T13:11:43+01:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -13,9 +13,9 @@
      "vegetarisch": true,
      "kcal_100g": 129.0,
      "eiweiss_100g": 3.2,
-     "gesundheit": 7,
-     "kcal_portion": 258,
-     "begruendung": "Gutes Gemüse, moderate Kohlenhydrate, wenig Fett"
+     "gesundheit": 6,
+     "kcal_portion": 387,
+     "begruendung": "Gemuese, aber fettreiche Sauce"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 6.6,
-     "gesundheit": 8,
-     "kcal_portion": 296,
-     "begruendung": "Hochwertiges Eiweiß, ballaststoffreich, moderate Kalorien"
+     "gesundheit": 7,
+     "kcal_portion": 444,
+     "begruendung": "Linsen proteinreich, moderate Kohlenhydrate"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
-     "gesundheit": 9,
-     "kcal_portion": 176,
-     "begruendung": "Viel Gemüse, wenig Fett, niedrige Kalorien"
+     "gesundheit": 8,
+     "kcal_portion": 264,
+     "begruendung": "Viel Gemüse, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -56,8 +56,8 @@
      "kcal_100g": 131.0,
      "eiweiss_100g": 5.6,
      "gesundheit": 5,
-     "kcal_portion": 262,
-     "begruendung": "Fettig, viel Fleisch, moderate Kalorien"
+     "kcal_portion": 393,
+     "begruendung": "Fleischkäse sehr fettreich"
     }
    ]
   },
